@@ -155,3 +155,10 @@ The LLM generated tests with random emails like "test@test.com" which return 400
 reqres.in API. Had to specify the exact valid email (eve.holt@reqres.in) and that reqres.in
 only accepts a predefined set of users for register/login. Also, originally missed the delay
 endpoint — added it after reviewing the API docs to cover timeout/performance testing.
+
+> **⚠️ API Switch Note:** After initial development, reqres.in introduced a mandatory paid API
+> key requirement (all endpoints return 403 Forbidden without it). The API tests were rewritten
+> to target **JSONPlaceholder** (`https://jsonplaceholder.typicode.com`) — a free, no-auth REST
+> API. Test coverage was adapted to match JSONPlaceholder's endpoints: CRUD on posts/users,
+> nested resources (comments), query filtering, schema validation, and auth token injection.
+> The original reqres.in prompt above is preserved for transparency.

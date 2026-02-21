@@ -30,7 +30,7 @@
 - **What I changed:**
   - Login: Added exact error strings from the target app
   - Dashboard: Added explicit login precondition in beforeEach
-  - API: Fixed email/password to use reqres.in's accepted values
+  - API: Initially targeted reqres.in; switched to JSONPlaceholder after reqres.in added paid API key requirement
 
 ### 3. LLM Integration Code
 - **Tool:** Antigravity

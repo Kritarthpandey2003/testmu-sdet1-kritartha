@@ -93,7 +93,7 @@ npx playwright show-report
 |--------|-------|---------------|
 | **Login** | 12 | Valid/invalid creds, empty fields, SQL/XSS injection, session flow |
 | **Dashboard** | 12 | Page load, content accuracy, responsive (mobile/tablet/desktop), logout |
-| **REST API** | 13 | CRUD operations, auth, error handling (400/404), schema validation, pagination, delay |
+| **REST API** | 13 | CRUD operations, nested resources, filtering, error handling (404), schema validation, auth token injection |
 | **Total** | **37** | |
 
 ---

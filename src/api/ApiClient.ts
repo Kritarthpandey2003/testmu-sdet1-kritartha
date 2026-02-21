@@ -5,7 +5,7 @@ import { logger } from '../utils/logger';
 /**
  * REST API Client — wraps Playwright's APIRequestContext
  *
- * Targets: https://reqres.in/api
+ * Targets: https://jsonplaceholder.typicode.com
  * Provides typed CRUD methods with auth token injection
  * and response logging for the Failure Explainer.
  */
