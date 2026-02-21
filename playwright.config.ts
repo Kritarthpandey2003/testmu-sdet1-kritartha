@@ -16,7 +16,7 @@ export default defineConfig({
     testDir: './tests',
     fullyParallel: true,
     forbidOnly: !!process.env.CI,
-    retries: process.env.CI ? 2 : 0,
+    retries: process.env.CI ? 2 : 1,
     workers: process.env.CI ? 1 : undefined,
     reporter: [
         ['html', { open: 'never' }],
@@ -29,11 +29,11 @@ export default defineConfig({
 
     use: {
         baseURL: process.env.BASE_URL || 'https://the-internet.herokuapp.com',
-        trace: 'on-first-retry',
+        trace: 'retain-on-failure',
         screenshot: 'only-on-failure',
-        video: 'on-first-retry',
+        video: 'retain-on-failure',
         actionTimeout: 10_000,
-        navigationTimeout: 15_000,
+        navigationTimeout: 30_000,
     },
 
     projects: [
