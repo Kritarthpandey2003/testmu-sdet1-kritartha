@@ -1,0 +1,32 @@
+{
+  "name": "testmu-sdet1-kritartha",
+  "version": "1.0.0",
+  "description": "AI-powered test automation framework — TestMu SDET-1 Hackathon",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:login": "npx playwright test tests/login/",
+    "test:dashboard": "npx playwright test tests/dashboard/",
+    "test:api": "npx playwright test tests/api/",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx playwright show-report",
+    "typecheck": "npx tsc --noEmit"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "ai",
+    "sdet",
+    "testmu"
+  ],
+  "author": "Kritartha Pandey",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.0",
+    "dotenv": "^17.3.1",
+    "openai": "^6.22.0",
+    "typescript": "^5.9.3"
+  }
+}
